@@ -40,7 +40,7 @@ export function DonationSection() {
       return;
     }
     alert(
-      `Thank you! This would redirect to a secure payment processor.\n\nAmount: $${amount} CAD\nType: ${
+      `Demo only: no donation was processed and no payment details were collected.\n\nAmount selected: $${amount} CAD\nType: ${
         isMonthly ? "Monthly" : "One-time"
       }`
     );
@@ -231,7 +231,7 @@ export function DonationSection() {
 
               <div className="flex items-center justify-center space-x-2 text-sm text-muted-foreground">
                 <Shield className="w-4 h-4" />
-                <span>Secure donation powered by industry-standard encryption</span>
+                <span>Demo only: this form does not process payments or collect payment details.</span>
               </div>
             </CardContent>
           </Card>
@@ -272,11 +272,11 @@ export function DonationSection() {
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start space-x-2">
                     <div className="w-2 h-2 bg-accent rounded-full mt-2 flex-shrink-0" />
-                    <span>100% of donations go directly to water projects</span>
+                    <span>Sample impact claims shown for concept layout purposes</span>
                   </li>
                   <li className="flex items-start space-x-2">
                     <div className="w-2 h-2 bg-accent rounded-full mt-2 flex-shrink-0" />
-                    <span>Registered Canadian charity (tax receipts available)</span>
+                    <span>Demo only: no donations or tax receipts are issued through this site</span>
                   </li>
                   <li className="flex items-start space-x-2">
                     <div className="w-2 h-2 bg-accent rounded-full mt-2 flex-shrink-0" />

@@ -21,11 +21,11 @@ const openSans = OpenSans({
 });
 
 export const metadata: Metadata = {
-  title: "Samawada - Clean Water for East Africa",
+  title: "Samawada Concept Demo - Clean Water for East Africa",
   description:
-    "Canadian registered charity providing access to clean water to underserved communities in East Africa.",
+    "Portfolio concept demo of a clean-water nonprofit website. Not an official Samawada website, and the donation form does not process payments.",
   openGraph: {
-    title: "Samawada - Clean Water for East Africa",
+    title: "Samawada Concept Demo - Clean Water for East Africa",
     description:
       "Providing access to clean water to underserved communities in East Africa.",
     type: "website",
@@ -37,8 +37,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="en">
       <body className={`${workSans.variable} ${openSans.variable} antialiased`}>
 <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
+  <div role="note" style={{ background: "#111827", color: "#fff", padding: "10px 16px", textAlign: "center", fontSize: 14, lineHeight: 1.5, position: "relative", zIndex: 9999 }}>Portfolio concept demo — not an official Samawada website. The donation form does not process payments, and contact details are sample content.</div>
   <Header />
-  <main className="pt-16 lg:pt-[76px]">{children}</main>
+  <main>{children}</main>
   <Footer />
 </ThemeProvider>
 

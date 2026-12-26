@@ -2,7 +2,11 @@
 
 **A responsive nonprofit website built with Next.js and TypeScript, focused on clean-water access, community-led development, project storytelling, and a clear donor journey.**
 
-Samawada is a multi-page web experience designed to make a complex humanitarian mission easy to understand. The site connects visitors with clean-water projects, the organization's approach, founder story, team, community impact, upcoming events, and an interactive donation experience.
+Samawada is a multi-page portfolio concept designed to make a complex humanitarian mission easy to understand.
+
+> **Portfolio concept:** This is an independent front-end concept, not an official Samawada website. The donation form is a demonstration: it does not process payments, collect payment details, or issue tax receipts, and the contact details, impact figures, and testimonials are sample content.
+
+The site connects visitors with clean-water projects, the organization's approach, founder story, team, community impact, upcoming events, and an interactive donation experience.
 
 **[View the live demo](https://kyla-zeit.github.io/samawada/)**
 
@@ -348,7 +352,7 @@ samawada/
 │   ├── upcoming-events-section.tsx
 │   └── what-we-do-content.tsx
 ├── docs/
-│   └── assets/                 # README portfolio previews
+│   └── assets/                 # README portfolio previews (docs/ also holds an older exported build that the Pages workflow does not use)
 ├── public/
 ├── next.config.mjs
 ├── package.json
@@ -360,3 +364,7 @@ samawada/
 Samawada is a portfolio-scale nonprofit web application focused on responsive front-end engineering, information architecture, content presentation, donor UX, and static deployment.
 
 The current project does not include a production payment gateway, donation database, CMS, authenticated administration area, or server-side form processing. Those would be separate production integrations rather than features implied by the front-end prototype.
+
+## Licence
+
+No licence is granted for reuse of this code or content. Samawada's name, logo, and content belong to their respective owners.

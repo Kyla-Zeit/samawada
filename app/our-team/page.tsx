@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Mail, Linkedin, Globe } from "lucide-react";
+import { withBase } from "@/lib/withBase";
 
 // ---------- page meta ----------
 export const metadata: Metadata = {
@@ -29,41 +30,36 @@ const leadership: TeamMember[] = [
     role: "Founder and President",
     bio:
       "CEO of Digital Connections Inc., founder of the Harmony Iftar Dinner and Women’s Power Lunch, and mentor through Gateways to Success, empowering youth and women in Ottawa.",
-    image: "/team/ayan.jpg",
+    image: "/placeholder-user.jpg",
     email: "info@samawada.org",
-    linkedin: "https://www.linkedin.com",
   },
   {
     name: "Alan Riddel",
-    role: "Vise President",
+    role: "Vice President",
     bio:
       "Partner at Soloway Wright LLP, expert in employment, administrative, and human rights law, with work cited by the Supreme Court of Canada. Passionate cross-country skier, canoeist, and outdoor enthusiast.",
-    image: "/team/alan.jpg",
-    linkedin: "https://www.linkedin.com",
+    image: "/placeholder-user.jpg",
   },
   {
     name: "Blandine Stringer",
     role: "Treasurer",
     bio:
       "Human resources specialist with experience at Health Canada and PHAC, and former manager in international development. Active board member in interfaith and women’s organizations.",
-    image: "/team/blandine.jpg",
-    linkedin: "https://www.linkedin.com",
+    image: "/placeholder-user.jpg",
   },
   {
     name: "Fatima Suleiman",
-    role: "Communication",
+    role: "Communications",
     bio:
       "Law student with experience in legal research, policy, and advocacy, committed to social justice and international development.",
-    image: "/team/fatima.jpg",
-    linkedin: "https://www.linkedin.com",
+    image: "/placeholder-user.jpg",
   },
   {
     name: "Anisa Shafea",
     role: "Secretary",
     bio:
       "Regulatory Business Coordinator at Environment and Climate Change Canada, Public Service Award of Excellence recipient, and dedicated Samawada Board member.",
-    image: "/team/anisa.jpg",
-    linkedin: "https://www.linkedin.com",
+    image: "/placeholder-user.jpg",
   },
 ];
 
@@ -101,7 +97,7 @@ function TeamCard({ m }: { m: TeamMember }) {
       {/* Image (consistent aspect for a neat grid) */}
       <div className="relative aspect-[4/3] w-full bg-muted">
         <Image
-          src={m.image ?? "/team/placeholder.jpg"}
+          src={withBase(m.image ?? "/placeholder-user.jpg")}
           alt={m.name}
           fill
           sizes="(max-width: 768px) 100vw, 33vw"
