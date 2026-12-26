@@ -1,5 +1,6 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Quote } from "lucide-react";
+import { withBase } from "@/lib/withBase";
 
 const testimonials = [
   {
@@ -37,7 +38,7 @@ export function TestimonialsSection() {
             Community Voices
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
-            Hear directly from the communities we serve about the impact of clean water access
+            Sample testimonials shown for concept layout purposes
           </p>
         </div>
 
@@ -49,7 +50,7 @@ export function TestimonialsSection() {
                 <blockquote className="text-foreground mb-6 leading-relaxed">"{t.quote}"</blockquote>
                 <div className="flex items-center space-x-4">
                   <img
-                    src={t.image || "/placeholder.svg"}
+                    src={withBase(t.image || "/placeholder.svg")}
                     alt={t.author}
                     className="w-12 h-12 rounded-full object-cover"
                   />

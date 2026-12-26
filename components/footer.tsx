@@ -15,8 +15,7 @@ export function Footer() {
             </div>
 
             <p className="text-background/80 mb-6 leading-relaxed max-w-md">
-              Canadian registered charitable organization providing access to clean water to underserved communities in
-              East Africa, with particular focus in Somalia.
+              Portfolio concept demo of a clean-water nonprofit website focused on East Africa, with particular focus in Somalia. This is not an official Samawada website.
             </p>
 
             <div className="space-y-3 text-sm">
@@ -114,8 +113,8 @@ export function Footer() {
         <div className="border-t border-background/20 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-sm text-background/60">
-              <p>© 2025 Samawada Organization. All rights reserved.</p>
-              <p className="mt-1">Registered Charity Number: 723571485 RR 0002</p>
+              <p>© 2025 Samawada concept demo. Sample content for portfolio purposes.</p>
+              <p className="mt-1">Demo only: donations are not processed through this site.</p>
             </div>
 
             {/* Social Media */}
